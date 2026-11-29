@@ -191,6 +191,7 @@ a{color:inherit;text-decoration:none}
 .toast{pointer-events:none}
 
 </style>
+<link rel="stylesheet" href="assets/plants.css?v=20261129a">
 </head>
 <body>
 <div class="app"><div id="home" class="view"></div><div id="ladder" class="view"></div><div id="detail" class="view"></div><div id="review" class="view"></div><div id="practice" class="view"></div><div id="parent" class="view"></div><div id="diag" class="view"></div></div>
@@ -417,7 +418,7 @@ function detail(id, tab){
   const groups = s.groups.map(g => { const list = g.points.filter(p => todo ? p.status !== "done" : p.status === "done"); if (!list.length) return "";
     return `<div class="grp"><h3>${en ? esc(g.name) : esc(g.zh) + `<small>${esc(g.name)}</small>`}</h3>${list.map(p => {
       const r = todo ? raise1(DONE + (k++)) : 0;
-      return `<div class="pt"><span class="dt" style="background:${p.status === "done" ? "#15a066" : p.status === "doing" ? "#f2b21b" : "#d6cfbd"}"></span><div class="t"><span class="content">${esc(p.name)}</span><small>${p.status === "done" ? t("pt.done") : p.status === "doing" ? t("pt.doing", {p: p.pct}) : t("pt.todo")}</small>${window.XS_PRACTICE ? XS_PRACTICE.button(p.id) : ""}${p.status === "doing" ? `<div class="pbar"><div style="width:${p.pct}%"></div></div>` : ""}</div>
+      return `<div class="pt" data-kp="${esc(p.id)}" data-st="${p.status}"><span class="dt" style="background:${p.status === "done" ? "#15a066" : p.status === "doing" ? "#f2b21b" : "#d6cfbd"}"></span><div class="t"><span class="content">${esc(p.name)}</span><small>${p.status === "done" ? t("pt.done") : p.status === "doing" ? t("pt.doing", {p: p.pct}) : t("pt.todo")}</small>${window.XS_PRACTICE ? XS_PRACTICE.button(p.id) : ""}${p.status === "doing" ? `<div class="pbar"><div style="width:${p.pct}%"></div></div>` : ""}</div>
         ${todo ? `<span class="raise"${r > 500 ? ' style="background:linear-gradient(180deg,#c9b8ff,#8f6ef0);color:#fff;box-shadow:inset 0 -2px 0 #6a46b8"' : ""}>+${money(r)}<small>${r > 500 ? t("pt.promo") : t("pt.pay")}</small></span>` : `<span class="raise got">${t("pt.counted")}<small>${t("pt.pay")}</small></span>`}</div>`; }).join("")}</div>`; }).join("");
   document.getElementById("detail").innerHTML = `
   <div class="top"><a class="back" href="#home">${t("backEarn")}</a>${TAGS()}</div>
@@ -520,6 +521,8 @@ addEventListener("hashchange", route); route();
 </script>
 <script src="assets/practice.js"></script>
 <script src="assets/diag.js"></script>
+<script src="assets/plants-data.js?v=20261129a"></script>
+<script src="assets/plants.js?v=20261129a"></script>
 <script>route();  /* xs_practice.js loaded: redraw so the practice buttons and the progress tools show on every page */</script>
 </body>
 </html>
