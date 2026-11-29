@@ -1,0 +1,62 @@
+/* 小树的小金库和衣橱（assets/treasure.js） */
+.tr-home .sec{flex-wrap:wrap}.tr-home .sec h2{white-space:nowrap}.tr-home .sec span{text-align:left}
+.tr-duo{display:grid;grid-template-columns:1fr;gap:10px}
+.tr-bank .tr-txt{padding-right:62px}.tr-bank .tr-txt .tr-bar,.tr-bank .tr-txt .m{margin-right:-62px}
+.tr-bank,.tr-ward{position:relative;text-align:left;border-radius:20px;padding:12px 13px;font:inherit;color:var(--ink);border:1px solid;min-width:0}
+.tr-bank{display:flex;flex-direction:column;gap:4px;cursor:pointer;background:linear-gradient(160deg,#fffaf0,#fff0c7);border-color:#f0d58a;box-shadow:0 6px 16px rgba(201,138,0,.12)}
+.tr-ward{background:linear-gradient(160deg,#fff7fa,#fde4ee);border-color:#f3c3d5;box-shadow:0 6px 16px rgba(181,71,107,.10)}
+.tr-jar{width:64px;height:64px;position:absolute;right:8px;top:6px}
+.tr-jar svg{width:100%;height:100%}
+.tr-bank .k,.tr-ward .k{font-size:12px;font-weight:800;color:#7a5600}
+.tr-ward .k{color:#9c3159}
+.tr-bank b,.tr-ward b{font-size:24px;font-weight:800;font-variant-numeric:tabular-nums;margin-top:2px;display:inline-block}
+.tr-bank b{color:#a26a00}.tr-ward b{color:#b5476b}
+.tr-bank small,.tr-ward small{font-size:11.5px;color:var(--muted);font-weight:700}
+.tr-bank .m,.tr-ward .m{font-size:11.5px;color:#5d6578;line-height:1.4;margin-top:3px}
+.tr-bank .tap{font-size:11px;font-weight:800;color:#a26a00;margin-top:auto;padding-top:4px}
+.tr-bar{height:8px;border-radius:9px;background:rgba(0,0,0,.07);overflow:hidden;margin:6px 0 2px}
+.tr-bar div{height:100%;border-radius:9px;transition:width .4s ease}
+.tr-bar.gold div{background:linear-gradient(90deg,#f5a400,#ffd866)}
+.tr-bar.rose div{background:linear-gradient(90deg,#e889a8,#e2b13c)}
+.tr-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:8px}
+.tr-grid.wide{grid-template-columns:repeat(auto-fill,minmax(48px,1fr))}
+.tr-slot{aspect-ratio:1;border-radius:12px;background:#fff;border:1px solid #f3d3df;padding:3px;display:grid;place-items:center;cursor:pointer;min-width:0}
+.tr-slot svg{width:100%;height:100%}
+.tr-slot.empty{background:rgba(255,255,255,.5);border-style:dashed;cursor:default}
+.tr-slot.locked{cursor:default;background:#f6f3ee;border-color:#ebe5d8}
+.tr-slot.locked svg{filter:grayscale(1);opacity:.28}
+button.tr-slot:hover{transform:translateY(-2px);box-shadow:0 4px 10px rgba(181,71,107,.18)}
+.tr-sub{font-size:11.5px;font-weight:700;color:#9c3159;margin-top:3px}
+.skill .mini div{background:linear-gradient(90deg,#e889a8,#f2b21b)!important}
+.tr-shelf{margin-top:12px;padding:12px}
+.tr-shead b{font-size:14px;color:#9c3159}
+.tr-shead .m{display:block;font-size:11.5px;color:var(--muted)}
+.pt .tr-name{display:block;width:fit-content;max-width:100%;margin:3px 0 0;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:800;line-height:1.55;background:#fbeef3;color:#9c3159}
+.pt.tr-done .tr-name{background:linear-gradient(90deg,#e889a8,#d9a42c);color:#fff;cursor:pointer}
+.pt.tr-done .dt{display:none}
+.tr-thumb{flex:none;width:46px;height:46px;padding:4px;border-radius:14px;border:1px solid #f3c3d5;background:#fff7fa;cursor:pointer;align-self:center}
+.tr-thumb svg{width:100%;height:100%;display:block}
+#tr-card{position:fixed;inset:0;z-index:9000;display:grid;place-items:center;padding:16px}
+#tr-card[hidden]{display:none}
+#tr-card .tr-bg{position:absolute;inset:0;background:rgba(22,20,40,.55)}
+#tr-card .tr-box{position:relative;width:min(400px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow:auto;background:#fffdfb;border-radius:26px;box-shadow:0 30px 60px rgba(0,0,0,.3);animation:trpop .25s ease;color:var(--ink)}
+@keyframes trpop{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+#tr-card .tr-art{display:grid;place-items:center;padding:26px 0 18px;border-radius:26px 26px 0 0}
+#tr-card .tr-art svg{width:150px;height:150px;filter:drop-shadow(0 8px 14px rgba(0,0,0,.15))}
+#tr-card .tr-art.jar{background:radial-gradient(120% 100% at 50% 0%,#fff 0%,#fff3cc 60%,#ffe08a 100%)}
+#tr-card .tr-x{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:22px;line-height:40px;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+#tr-card .tr-body{padding:14px 18px 18px}
+#tr-card .tr-kick{font-size:11.5px;font-weight:800;color:#b5476b;letter-spacing:.02em}
+#tr-card .money .tr-kick{color:#a26a00}
+#tr-card h3{font-size:1.4rem;margin:3px 0 0}
+#tr-card .tr-en{margin:0;font-size:.9rem;color:var(--muted)}
+#tr-card .tr-fact{margin:12px 0 0;padding:11px 13px;border-radius:14px;background:#fbf1f5;font-size:.95rem;line-height:1.55}
+#tr-card .money .tr-fact{background:#fff6dc}
+#tr-card .tr-saved{margin:10px 0 0;font-size:.85rem;font-weight:800;color:#a26a00}
+#tr-card .tr-from{margin:4px 0 0;font-size:.82rem;color:var(--muted)}
+#tr-card .tr-acts{display:flex;gap:8px;margin-top:14px}
+#tr-card .tr-acts button{flex:1;min-height:44px;border-radius:14px;border:0;font:inherit;font-weight:800;cursor:pointer;background:var(--navy);color:#fff}
+#tr-card .tr-acts button.ghost{background:#f1ece4;color:#4a3b12}
+#tr-card .tr-note{margin:10px 0 0;font-size:10.5px;color:var(--muted)}
+@media (max-width:420px){.tr-jar{width:58px;height:58px}}
+@media (prefers-reduced-motion:reduce){#tr-card .tr-box{animation:none}.tr-bar div{transition:none}}
