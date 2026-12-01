@@ -226,11 +226,11 @@ const XS_I18N = {
   "home.legend": "绿色：你已经走过的路；紫色圆点：下一个职位。每升一个职位，月薪跳一大级；职位越高，多学 1 个知识点涨得越多（现在每多掌握 1 个约 +{a}/月，到 80% 时约 +{b}/月）。",
   "home.ladderBtn": "🪜 看看职业阶梯", "home.skillsH": "🛠️ 我的赚钱技能", "home.skillsS": "每科是一项技能 · 点开看还没学会的",
   "skill.pending": "即将推出", "skill.pendingMeta": "题库还在准备", "skill.gain": "学完 +{g}/月", "skill.meta": "已完成 {p}% · 还剩 {q}%", "skill.left": "还有 <b>{n}</b> 个未完成",
-  "home.note": "说明：钱是虚拟的（虚拟币），只用来表示「赚钱能力」，不兑换零花钱。进度来自在这台设备上做练习的记录：一个知识点做对 5 题就算掌握（部分对算半题）。月薪和复习奖金的数字都是示例。英文的题库还在准备，即将推出。",
+  "home.note": "说明：钱是虚拟的（虚拟币），只用来表示「赚钱能力」，不兑换零花钱。进度来自在这台设备上做练习的记录：一个知识点做对 5 题就算掌握（部分对算半题）。月薪和复习奖金的数字都是示例。",
   "back": "‹ 返回", "backEarn": "‹ 赚钱能力",
   "ladder.h": "🪜 职业阶梯", "ladder.s": "掌握程度决定职位和月薪", "ladder.here": "你在这里", "ladder.range": "掌握 {a}%–{b}%", "ladder.top": "掌握 {a}% 以上",
   "ladder.need": " · 还差 {n} 个知识点", "ladder.upTo": "到 {hi} /月", "ladder.max": "最高 {hi} /月",
-  "ladder.nudge": "老板的月薪是实习生的 <b>{x}</b> 倍。差别只在于：掌握了多少知识。", "ladder.note": "职位名称、月薪数额都是示例；钱是虚拟的。全部 {n} 个知识点（6 科，示例）。",
+  "ladder.nudge": "老板的月薪是实习生的 <b>{x}</b> 倍。差别只在于：掌握了多少知识。", "ladder.note": "职位名称、月薪数额都是示例；钱是虚拟的。全部 {n} 个知识点（{s} 科，示例）。",
   "pt.done": "已掌握", "pt.doing": "练习中 {p}%", "pt.todo": "还没开始", "pt.promo": "升职点！", "pt.pay": "月薪", "pt.counted": "✓ 已计入",
   "detail.kicker": "赚钱技能 · {s}", "detail.scope": "范围：{x}", "detail.know": "掌握程度",
   "detail.boost": "把这 {n} 个都掌握，月薪从 {a} 涨到 <b>{b}</b>（+{c}）", "detail.todoTab": "📚 还没掌握（{n}）", "detail.doneTab": "✅ 已掌握（{n}）",
@@ -267,11 +267,11 @@ const XS_I18N = {
   "home.legend": "Green: the road you've already walked. Purple dot: your next job. Each promotion makes your pay jump, and the higher the job, the more each new topic adds (right now each topic adds about +{a}/month; at 80% it's about +{b}/month).",
   "home.ladderBtn": "🪜 See the career ladder", "home.skillsH": "🛠️ My earning skills", "home.skillsS": "Each subject is a skill · Tap to see what's left",
   "skill.pending": "Coming soon", "skill.pendingMeta": "Questions are being prepared", "skill.gain": "Finish it: +{g}/month", "skill.meta": "{p}% done · {q}% left", "skill.left": "<b>{n}</b> to go",
-  "home.note": "Note: the money is virtual (virtual coins). It only shows \"earning power\" and can't be swapped for pocket money. Progress comes from the practice done on this device: a topic counts as learned after 5 right answers (partly right = ½). Pay and review-bonus numbers are examples. English questions are still being prepared and are coming soon.",
+  "home.note": "Note: the money is virtual (virtual coins). It only shows \"earning power\" and can't be swapped for pocket money. Progress comes from the practice done on this device: a topic counts as learned after 5 right answers (partly right = ½). Pay and review-bonus numbers are examples.",
   "back": "‹ Back", "backEarn": "‹ Earning power",
   "ladder.h": "🪜 Career ladder", "ladder.s": "What you know decides your job and pay", "ladder.here": "You're here", "ladder.range": "Know {a}%–{b}%", "ladder.top": "Know {a}% or more",
   "ladder.need": " · {n} topics to go", "ladder.upTo": "up to {hi} /month", "ladder.max": "up to {hi} /month (top)",
-  "ladder.nudge": "A boss earns <b>{x}</b> times as much as an intern. The only difference is how much they know.", "ladder.note": "Job names and pay are examples; the money is virtual. {n} topics in all (6 subjects, example).",
+  "ladder.nudge": "A boss earns <b>{x}</b> times as much as an intern. The only difference is how much they know.", "ladder.note": "Job names and pay are examples; the money is virtual. {n} topics in all ({s} subjects, example).",
   "pt.done": "Learned", "pt.doing": "Practising {p}%", "pt.todo": "Not started", "pt.promo": "Promotion!", "pt.pay": "pay", "pt.counted": "✓ Counted",
   "detail.kicker": "Earning skill · {s}", "detail.scope": "Covers: {x}", "detail.know": "What you know",
   "detail.boost": "Learn all {n} and your pay goes from {a} to <b>{b}</b> (+{c})", "detail.todoTab": "📚 Not learned yet ({n})", "detail.doneTab": "✅ Learned ({n})",
@@ -391,7 +391,7 @@ function home(){
   ${window.XS_DIAG ? XS_DIAG.card() : ""}
   <div class="sec"><h2>${t("home.skillsH")}</h2><span>${t("home.skillsS")}</span></div>
   ${D.subjects.map(s => { const sk = skill(s.id) || subjName(s);
-    if (s.pending) return `<div class="skill pending"><div class="ic" style="background:${s.color}">${s.icon}</div><div class="mid"><div class="nm"><span>${sk} <small>${subjName(s)}</small></span><em style="color:#999">${t("skill.pending")}</em></div><div class="meta"><span>${t("skill.pendingMeta")}</span></div></div></div>`;
+    if (s.pending) return "";   // 没做好的不要放 (Lu): a subject with no questions yet is not shown at all
     const x = sum(s), gain = salary(mOf(DONE + x.left)) - s0();
     return `<a class="skill" href="#s=${s.id}"><div class="ic" style="background:${s.color}">${s.icon}</div><div class="mid">
       <div class="nm"><span>${sk} <small>${subjName(s)}</small></span><em>${t("skill.gain", {g: money(gain)})}</em></div>
@@ -412,7 +412,7 @@ function ladder(){
       <div class="t"><b>${jt(j)}</b><div>${jd(j)}</div><div>${nxt ? t("ladder.range", {a: Math.round(j.at * 100), b: Math.round(nxt.at * 100)}) : t("ladder.top", {a: Math.round(j.at * 100)})}${st === "lock" ? t("ladder.need", {n: needP}) : ""}</div></div>
       <div class="sal">${money(lo)}${nxt ? "+" : ""}<small>${nxt ? t("ladder.upTo", {hi: money(hi)}) : t("ladder.max", {hi: money(hi)})}</small></div></div>`; }).join("")}
   <div class="nudge"><span class="e">💡</span><div>${t("ladder.nudge", {x: Math.round(salary(.8) / salary(0))})}</div></div>
-  <p class="note">${t("ladder.note", {n: N})}</p>`;
+  <p class="note">${t("ladder.note", {n: N, s: live.length})}</p>`;
 }
 function detail(id, tab){
   const s = D.subjects.find(x => x.id === id), x = sum(s), todo = tab !== "done", sk = skill(id);
@@ -510,10 +510,10 @@ function route(){
   document.documentElement.lang = uiLang() === "en" ? "en" : "zh";
   document.title = t("title");
   document.querySelectorAll(".view").forEach(v => v.classList.remove("on"));
-  if (h.startsWith("p=") && window.XS_PRACTICE) { XS_PRACTICE.open(h.slice(2)); document.getElementById("practice").classList.add("on"); }
+  if (h.startsWith("p=") && window.XS_PRACTICE && XS_PRACTICE.has(h.slice(2))) { XS_PRACTICE.open(h.slice(2)); document.getElementById("practice").classList.add("on"); }
   else if (h.startsWith("diag") && window.XS_DIAG) { XS_DIAG.route(h); document.getElementById("diag").classList.add("on"); }   // 摸底测试 
   else if (h === "parent" && window.XS_PRACTICE) { XS_PRACTICE.parent(); document.getElementById("parent").classList.add("on"); }
-  else if (h.startsWith("s=")) { detail(h.slice(2), "todo"); document.getElementById("detail").classList.add("on"); }
+  else if (h.startsWith("s=") && live.some(s => s.id === h.slice(2))) { detail(h.slice(2), "todo"); document.getElementById("detail").classList.add("on"); }
   else if (h === "ladder") { ladder(); document.getElementById("ladder").classList.add("on"); }
   else if (h === "review" || h === "review-sprint") { review(h === "review-sprint"); document.getElementById("review").classList.add("on"); }
   else if (h === "bonus") { review(true); document.getElementById("review").classList.add("on"); bonusPop(); }
