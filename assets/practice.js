@@ -345,7 +345,7 @@
   }
   const hashPin = (pin, salt) => { let x = salt + ":" + pin; for (let i = 0; i < 2000; i++) x = sha256(x); return x; };
   const readParent = () => { try { return JSON.parse(localStorage.getItem(PARENT_KEY) || "null"); } catch (e) { return null; } };
-  function savePin(pin) { const salt = Array.from({ length: 4 }, () => rnd(1e9).toString(36)).join(""); localStorage.setItem(PARENT_KEY, JSON.stringify({ salt, hash: hashPin(pin, salt) })); }
+  function savePin(pin, via) { const salt = Array.from({ length: 4 }, () => rnd(1e9).toString(36)).join(""); localStorage.setItem(PARENT_KEY, JSON.stringify({ salt, hash: hashPin(pin, salt) })); if (window.CloudAuth && CloudAuth.pinSaved) CloudAuth.pinSaved(pin, via || "set"); }   /* logged in: the account PIN follows (cloud.js) */
   let unlocked = false, mode = "enter", msg = "";
   /* wrong-PIN counter + lockout (5 tries → 5 minutes), kept in localStorage so a reload doesn't clear it */
   const LOCK_KEY = "xiaoshu-mockup.pinlock.v1", MAX_FAILS = 5, LOCK_MS = 5 * 60 * 1000;
@@ -357,7 +357,7 @@
   function tryPin(pin) {
     const P = readParent(); if (!P) return { ok: false, why: "nopin" };
     const w = waitSecs(); if (w > 0) return { ok: false, why: "wait", wait: w };
-    if (valid(pin) && hashPin(pin, P.salt) === P.hash) { writeLock(0, 0); return { ok: true }; }
+    if (valid(pin) && (P.v === 2 && window.CloudPin ? CloudPin.verify(pin, P) : hashPin(pin, P.salt) === P.hash)) { writeLock(0, 0); if (window.CloudAuth && CloudAuth.pinVerified) CloudAuth.pinVerified(pin); return { ok: true }; }   /* v2 = account PIN record (cloud.js) */
     const f = readLock().fails + 1;
     if (f >= MAX_FAILS) { writeLock(0, Date.now() + LOCK_MS); return { ok: false, why: "wait", wait: LOCK_MS / 1000 }; }
     writeLock(f, 0); return { ok: false, why: "wrong", left: MAX_FAILS - f };
@@ -393,7 +393,7 @@
       if (a === "set") { if (!valid(v("pin1"))) msg = t("pc.need4"); else if (v("pin1") !== v("pin2")) msg = t("pc.mismatch"); else { savePin(v("pin1")); unlocked = true; } }
       else if (a === "unlock") { const r = tryPin(v("pin1")); if (r.ok) unlocked = true; else msg = r.why === "wait" ? t("rl.locked", { t: mmss(r.wait) }) : t("pc.bad"); }
       else if (a === "forgot") mode = "reset";
-      else if (a === "reset") { if (v("phrase").trim() !== PHRASE) msg = t("pc.badPhrase"); else if (!valid(v("pin1"))) msg = t("pc.need4"); else if (v("pin1") !== v("pin2")) msg = t("pc.mismatch"); else { savePin(v("pin1")); unlocked = true; mode = "enter"; } }
+      else if (a === "reset") { if (v("phrase").trim() !== PHRASE) msg = t("pc.badPhrase"); else if (!valid(v("pin1"))) msg = t("pc.need4"); else if (v("pin1") !== v("pin2")) msg = t("pc.mismatch"); else { savePin(v("pin1"), "phrase"); unlocked = true; mode = "enter"; } }
       else if (a === "lock") unlocked = false;
       parentView(); return;
     }
@@ -469,7 +469,7 @@
     else if (a === "back") G.step = "enter";
     else if (a === "reset-pin") { resetGrantUntil = 0;   // 我是家长: changes the PIN only; no grant, progress untouched
       if (v("phrase").replace(/\s+/g, "") !== PHRASE) G.msg = t("pc.badPhrase"); else if (!valid(v("pin1"))) G.msg = t("pc.need4"); else if (v("pin1") !== v("pin2")) G.msg = t("pc.mismatch");
-      else { savePin(v("pin1")); writeLock(0, 0); G.step = "enter"; G.msg = t("rl.newSetEnter"); } }
+      else { savePin(v("pin1"), "phrase"); writeLock(0, 0); G.step = "enter"; G.msg = t("rl.newSetEnter"); } }
     else if (a === "yes") { if (G.action === "reset") { if (applyReset()) refreshAfter("rl.done.reset"); else closeGate(); } else if (G.file && applyImport(G.file)) refreshAfter("rl.done.import"); else closeGate(); return; }
     gateView();
   });
@@ -486,6 +486,7 @@
   const tools = () => `<div class="sec"><h2>${t("rl.h")}</h2></div><div class="box xs-tools"><button class="xp-link" data-tool="export">${t("rl.export")}</button><button class="xp-link" data-tool="import">${t("rl.import")}</button><button class="xp-link" data-tool="reset" style="color:#c0392b">${t("rl.reset")}</button><input id="xs-import-file" type="file" accept="application/json,.json" hidden></div>`;
   /* shared with the 摸底测试 (xs_diag.js): the same answer checkers (numeric equality etc.), the same chips and the same parent PIN check.
      The test never writes the practice record (PROG_KEY); it keeps its own key. */
+  window.CloudSitePin = { key: PARENT_KEY, verify: pin => tryPin(pin) };   /* cloud.js: confirm this device's PIN before it becomes the account PIN */
   window.XS_CHECK = { partOk, numOk, exactOk, fracOk, numsetOk, pfOk, exprOk, spreadList, bestOrder, chips, rich, verifyPin: pin => tryPin(pin), hasPin: () => !!readParent() };
   window.XS_PRACTICE = {
     tools, canResetProgress, gateState: () => ({ open: G.open, step: G.step }),
