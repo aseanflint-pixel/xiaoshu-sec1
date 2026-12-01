@@ -367,7 +367,7 @@
      the PIN gate goes away, and password change will work by an email link to the registered address instead of the typed 我是家长.
      Every reset/import path asks only this function. */
   let resetGrantUntil = 0;
-  function canResetProgress() { return !!readParent() && Date.now() < resetGrantUntil; }   // set only by a correct PIN / first PIN, never by 我是家长
+  function canResetProgress() { return (!!readParent() || !!(window.CloudAuth && CloudAuth.signedIn())) && Date.now() < resetGrantUntil; }   /* cloud login: the parent account password grants it too */   // set only by a correct PIN / first PIN, never by 我是家长
   const valid = p => /^\d{4}$/.test(p);
   function parentView() {
     const el = document.getElementById("parent"); const P = readParent();
@@ -430,6 +430,13 @@
   }
   function startGate(action) {
     resetGrantUntil = 0; G.open = true; G.action = action; G.msg = ""; G.file = null;
+    if (window.CloudAuth && CloudAuth.signedIn()) {   /* cloud login: the parent account password confirms instead of the PIN; "use the PIN" falls back */
+      G.open = false;
+      CloudAuth.confirmParent(t(labelKey(action)), { tap: action === "import" }).then(r => {
+        if (r === "ok") { G.open = true; G.action = action; resetGrantUntil = Date.now() + 180000; afterGrant(); }
+        else if (r === "pin") { G.open = true; G.action = action; G.step = readParent() ? "enter" : "set"; gateView(); } });
+      return;
+    }
     G.step = readParent() ? "enter" : "set"; gateView();
   }
   function afterGrant() {                      // PIN accepted → import still needs a file, then both end in the final confirm
