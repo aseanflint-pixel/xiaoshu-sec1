@@ -48347,6 +48347,691 @@ window.XS_BANK = {
    "d": 2,
    "mode": "num",
    "val": 120
+  },
+  {
+   "id": "OS1SC101-T01",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which of these is the best description of science?",
+   "explanation": "Science builds knowledge from observations and experiments (evidence), and this knowledge can change when new evidence is found.",
+   "answer": "(3) a way of finding out about the natural world using evidence",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "a collection of opinions",
+    "a list of facts that never change",
+    "a way of finding out about the natural world using evidence",
+    "a set of rules made by the government"
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1SC101-T02",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which is an example of a scientific model?",
+   "explanation": "A model is a simplified representation that helps explain or predict something; a transport map simplifies the real routes.",
+   "answer": "(1) a map of the London Underground lines",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "a map of the London Underground lines",
+    "a photograph of a cat",
+    "a poem about the sea",
+    "a recipe for chocolate cake"
+   ],
+   "answer_index": 0
+  },
+  {
+   "id": "OS1SC101-T03",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which of these is technology that helps us see very small objects?",
+   "explanation": "A microscope magnifies very small objects such as cells.",
+   "answer": "(3) a microscope",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "a stopwatch",
+    "a thermometer",
+    "a microscope",
+    "a measuring cylinder"
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1SC101-T04",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Why do scientists repeat an experiment several times?",
+   "explanation": "Repeating an experiment and getting similar results shows that the results are reliable (not due to chance or a mistake).",
+   "answer": "(2) to check that the results are reliable",
+   "d": 1,
+   "mode": "choice",
+   "options": [
+    "to make the experiment longer",
+    "to check that the results are reliable",
+    "to change the aim of the experiment",
+    "to use up more apparatus"
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1SC101-T05",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "A map of Singapore is a model. Which is a limitation of this model?",
+   "explanation": "A model simplifies reality: a map leaves out many details. The other options are uses or features, not limitations.",
+   "answer": "(3) It does not show every building and tree.",
+   "d": 1,
+   "mode": "choice",
+   "options": [
+    "It is drawn to scale.",
+    "It shows where places are.",
+    "It does not show every building and tree.",
+    "It helps people find their way."
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1SC101-T06",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which is an ethical issue in science?",
+   "explanation": "Ethical issues are about right and wrong; testing medicines on animals raises the question of whether it is fair to the animals.",
+   "answer": "(2) whether animals should be used to test new medicines",
+   "d": 1,
+   "mode": "choice",
+   "options": [
+    "what colour a flame is",
+    "whether animals should be used to test new medicines",
+    "the boiling point of water",
+    "how many grams are in a kilogram"
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1SC101-T07",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Long ago, people thought that diseases were caused by bad air. Later, scientists saw germs under the microscope. What does this show?",
+   "explanation": "New evidence (seeing germs) changed the explanation. Scientific knowledge is tentative and can be revised.",
+   "answer": "(3) Scientific knowledge can change when new evidence is found.",
+   "d": 2,
+   "mode": "choice",
+   "options": [
+    "Scientists are never wrong.",
+    "Old ideas are always correct.",
+    "Scientific knowledge can change when new evidence is found.",
+    "Microscopes cause diseases."
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1SC101-T08",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which statement about using science and technology is the most responsible?",
+   "explanation": "Responsible use of science considers both benefits and harmful effects on society and the environment.",
+   "answer": "(3) Weigh the benefits against the possible harm to people and the environment before using it.",
+   "d": 2,
+   "mode": "choice",
+   "options": [
+    "Avoid all new technology because it may be harmful.",
+    "Only think about how much money it makes.",
+    "Weigh the benefits against the possible harm to people and the environment before using it.",
+    "Use every new invention as soon as possible."
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1SC101-T09",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "Fill in the blank: An idea that a scientist tests with an experiment is called a ______.",
+   "explanation": "A hypothesis is a suggested explanation or prediction that can be tested.\nAnswer: hypothesis",
+   "answer": "hypothesis",
+   "d": 0,
+   "mode": "exact",
+   "exact": [
+    "hypothesis",
+    "a hypothesis"
+   ]
+  },
+  {
+   "id": "OS1SC101-T10",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "open-ended",
+   "type_zh": "开放题",
+   "stem": "Give one advantage and one disadvantage of using a computer simulation instead of a real experiment.",
+   "explanation": "Step 1: A simulation is a computer model.\nStep 2: Models are useful but are simplified, so they have limitations.",
+   "answer": "Advantage: it is safer / cheaper / faster, and can show things that are too dangerous or too slow to do in real life. Disadvantage: the results are only as good as the model; it may not show everything that happens in real life.",
+   "d": 1,
+   "mode": "parent",
+   "marking": [
+    "one correct advantage (safer / cheaper / faster / can model dangerous or slow events) [1]",
+    "one correct disadvantage (simplified, may not match real life) [1]"
+   ]
+  },
+  {
+   "id": "OS1SC101-T11",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "open-ended",
+   "type_zh": "开放题",
+   "stem": "Plastic bags are cheap and useful, but many end up in the sea. Discuss one way science and technology can help to reduce this problem, and one limitation of that solution.",
+   "explanation": "Step 1: Name a scientific or technological solution.\nStep 2: Then say why it does not completely solve the problem.",
+   "answer": "Science can help by developing biodegradable bags that break down more quickly. Limitation: they may cost more, still need the right conditions to break down, and people still need to dispose of them properly.",
+   "d": 2,
+   "mode": "parent",
+   "marking": [
+    "one sensible way science/technology can help (biodegradable material, recycling technology, reusable bags) [1]",
+    "one valid limitation of that solution [1]"
+   ]
+  },
+  {
+   "id": "OS1SC101-T12",
+   "kp": "S1-SC-101",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "open-ended",
+   "type_zh": "开放题",
+   "stem": "A student says, 'A model of the Earth's layers made from clay is useless because it is not the real Earth.' Do you agree? Explain.",
+   "explanation": "Step 1: Models are not exact copies, but they help us understand things we cannot observe directly.\nStep 2: Every model has limitations.",
+   "answer": "Disagree. A model is a simplified representation; the clay model is useful because it shows the order and relative thickness of the layers, which we cannot see directly. Its limitation is that it does not show the real materials, temperatures or movements.",
+   "d": 2,
+   "mode": "parent",
+   "marking": [
+    "disagrees and states a use of the model (shows layers we cannot see) [1]",
+    "recognises a limitation of the model [1]"
+   ]
+  },
+  {
+   "id": "OS1SC119-T01",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "When white light passes through a prism, how many main colours are seen in the spectrum?",
+   "explanation": "The visible spectrum is usually described as 7 colours: red, orange, yellow, green, blue, indigo, violet.",
+   "answer": "(3) 7",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "10"
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1SC119-T02",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which colour of visible light is bent the least by a glass prism?",
+   "explanation": "Red light is refracted (bent) the least, and violet the most.",
+   "answer": "(1) red",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "red",
+    "blue",
+    "green",
+    "violet"
+   ],
+   "answer_index": 0
+  },
+  {
+   "id": "OS1SC119-T03",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which electromagnetic wave is used to cook food in a microwave oven?",
+   "explanation": "Microwave ovens use microwaves, which are absorbed by water in the food and heat it.",
+   "answer": "(4) microwaves",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "X-rays",
+    "ultraviolet",
+    "gamma rays",
+    "microwaves"
+   ],
+   "answer_index": 3
+  },
+  {
+   "id": "OS1SC119-T04",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which electromagnetic wave is used to send signals to and from mobile phones?",
+   "explanation": "Mobile phones communicate using microwaves (and radio waves).",
+   "answer": "(4) microwaves",
+   "d": 1,
+   "mode": "choice",
+   "options": [
+    "ultraviolet",
+    "X-rays",
+    "visible light",
+    "microwaves"
+   ],
+   "answer_index": 3
+  },
+  {
+   "id": "OS1SC119-T05",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Why do people wear sunglasses that block ultraviolet (UV) radiation?",
+   "explanation": "Too much UV radiation can damage the eyes (and skin), so UV-blocking sunglasses protect them.",
+   "answer": "(1) UV radiation can damage the eyes.",
+   "d": 1,
+   "mode": "choice",
+   "options": [
+    "UV radiation can damage the eyes.",
+    "UV radiation cannot reach the Earth.",
+    "UV radiation makes things look red.",
+    "UV radiation is too cold."
+   ],
+   "answer_index": 0
+  },
+  {
+   "id": "OS1SC119-T06",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which is the correct order of electromagnetic waves, from the longest wavelength to the shortest?",
+   "explanation": "The spectrum in order of decreasing wavelength: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays.",
+   "answer": "(4) radio waves, microwaves, infrared, visible light",
+   "d": 1,
+   "mode": "choice",
+   "options": [
+    "visible light, infrared, microwaves, radio waves",
+    "microwaves, radio waves, visible light, infrared",
+    "infrared, radio waves, visible light, microwaves",
+    "radio waves, microwaves, infrared, visible light"
+   ],
+   "answer_index": 3
+  },
+  {
+   "id": "OS1SC119-T07",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "A red filter is placed in front of white light. What colour of light comes through?",
+   "explanation": "A red filter lets only red light pass through and absorbs the other colours.",
+   "answer": "(2) red only",
+   "d": 2,
+   "mode": "choice",
+   "options": [
+    "all colours except red",
+    "red only",
+    "white",
+    "green and blue only"
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1SC119-T08",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "White light passes through a prism and the spectrum falls on a screen. A thermometer is placed just beyond the red end, where no light is seen. Its reading rises. Why?",
+   "explanation": "Infrared radiation has a slightly longer wavelength than red light; it is invisible but transfers heat, so the thermometer reading rises.",
+   "answer": "(1) Infrared radiation lies just beyond red and heats the thermometer.",
+   "d": 2,
+   "mode": "choice",
+   "options": [
+    "Infrared radiation lies just beyond red and heats the thermometer.",
+    "Ultraviolet radiation lies just beyond red.",
+    "The screen is reflecting violet light.",
+    "Sound waves from the prism heat the thermometer."
+   ],
+   "answer_index": 0
+  },
+  {
+   "id": "OS1SC119-T09",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "Name the radiation that our eyes can detect.",
+   "explanation": "Our eyes detect only the visible light part of the electromagnetic spectrum.\nAnswer: visible light",
+   "answer": "visible light",
+   "d": 0,
+   "mode": "exact",
+   "exact": [
+    "visible light",
+    "light"
+   ]
+  },
+  {
+   "id": "OS1SC119-T10",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "Name the electromagnetic wave used to send radio and television broadcasts over long distances.",
+   "explanation": "Radio waves have the longest wavelengths and are used for radio and TV broadcasting.\nAnswer: radio waves",
+   "answer": "radio waves",
+   "d": 1,
+   "mode": "exact",
+   "exact": [
+    "radio waves",
+    "radio wave",
+    "radio"
+   ]
+  },
+  {
+   "id": "OS1SC119-T11",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "open-ended",
+   "type_zh": "开放题",
+   "stem": "Explain why X-ray images show bones clearly but not the soft tissue around them.",
+   "explanation": "Step 1: Think about which parts of the body the X-rays can pass through.\nStep 2: The parts that absorb X-rays form the image of the bones.",
+   "answer": "X-rays pass easily through soft tissue such as skin and muscle but are absorbed by dense bones. So more X-rays reach the film/detector where there is only soft tissue, and the bones appear as light shadows.",
+   "d": 2,
+   "mode": "parent",
+   "marking": [
+    "X-rays pass through soft tissue [1]",
+    "bones absorb (block) X-rays, so they show up on the image [1]"
+   ]
+  },
+  {
+   "id": "OS1SC119-T12",
+   "kp": "S1-SC-119",
+   "level": "Sec 1",
+   "subject": "Science",
+   "type": "open-ended",
+   "type_zh": "开放题",
+   "stem": "Give one use of infrared radiation and one use of ultraviolet radiation in daily life.",
+   "explanation": "Recall the uses of each part of the electromagnetic spectrum.",
+   "answer": "Infrared: TV remote control / night-vision or thermal cameras / grilling food. Ultraviolet: sterilising water or equipment / detecting forged banknotes / sun lamps.",
+   "d": 2,
+   "mode": "parent",
+   "marking": [
+    "one correct use of infrared [1]",
+    "one correct use of ultraviolet [1]"
+   ]
+  },
+  {
+   "id": "OS1GE102-T01",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "How many continents are there?",
+   "explanation": "There are 7 continents: Asia, Africa, North America, South America, Antarctica, Europe and Australia (Oceania).",
+   "answer": "(3) 7",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1GE102-T02",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which is the largest continent?",
+   "explanation": "Asia is the largest continent by land area.",
+   "answer": "(2) Asia",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "Europe",
+    "Asia",
+    "Africa",
+    "Australia"
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1GE102-T03",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which continent is covered almost completely by ice?",
+   "explanation": "Antarctica, around the South Pole, is almost completely covered by an ice sheet.",
+   "answer": "(2) Antarctica",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "South America",
+    "Antarctica",
+    "Europe",
+    "Australia"
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1GE102-T04",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which ocean lies between Europe and North America?",
+   "explanation": "The Atlantic Ocean separates the Americas from Europe and Africa.",
+   "answer": "(3) Atlantic Ocean",
+   "d": 1,
+   "mode": "choice",
+   "options": [
+    "Pacific Ocean",
+    "Indian Ocean",
+    "Atlantic Ocean",
+    "Southern Ocean"
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1GE102-T05",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which line of latitude lies at about 23.5° south of the Equator?",
+   "explanation": "The Tropic of Capricorn is at about 23.5°S; the Tropic of Cancer is at about 23.5°N.",
+   "answer": "(3) Tropic of Capricorn",
+   "d": 1,
+   "mode": "choice",
+   "options": [
+    "Arctic Circle",
+    "0° line of longitude",
+    "Tropic of Capricorn",
+    "Tropic of Cancer"
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1GE102-T06",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which line divides the Earth into the Eastern and Western Hemispheres?",
+   "explanation": "The 0° line of longitude (through Greenwich) divides east from west; the Equator divides north from south.",
+   "answer": "(2) 0° line of longitude",
+   "d": 1,
+   "mode": "choice",
+   "options": [
+    "Antarctic Circle",
+    "0° line of longitude",
+    "Equator",
+    "Tropic of Cancer"
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1GE102-T07",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "A plane flies due south from Singapore to Australia. Which line of latitude does it cross first?",
+   "explanation": "Singapore is about 1°N. Flying south, the plane crosses the Equator (0°) first, then later the Tropic of Capricorn.",
+   "answer": "(2) Equator",
+   "d": 2,
+   "mode": "choice",
+   "options": [
+    "0° line of longitude",
+    "Equator",
+    "Arctic Circle",
+    "Tropic of Cancer"
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1GE102-T08",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which pair of continents is joined by a narrow strip of land and separated by the Panama Canal?",
+   "explanation": "The Isthmus of Panama links North and South America; the Panama Canal cuts across it.",
+   "answer": "(1) North America and South America",
+   "d": 2,
+   "mode": "choice",
+   "options": [
+    "North America and South America",
+    "Europe and Asia",
+    "Australia and Asia",
+    "Africa and Asia"
+   ],
+   "answer_index": 0
+  },
+  {
+   "id": "OS1GE102-T09",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "Name the continent where Singapore is found.",
+   "explanation": "Singapore is in Southeast Asia, at the southern tip of the Malay Peninsula.\nAnswer: Asia",
+   "answer": "Asia",
+   "d": 0,
+   "mode": "exact",
+   "exact": [
+    "Asia"
+   ]
+  },
+  {
+   "id": "OS1GE102-T10",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "Name the ocean that surrounds the continent of Antarctica.",
+   "explanation": "The ocean around Antarctica is called the Southern Ocean.\nAnswer: Southern Ocean",
+   "answer": "Southern Ocean",
+   "d": 1,
+   "mode": "exact",
+   "exact": [
+    "Southern Ocean",
+    "the Southern Ocean",
+    "Antarctic Ocean"
+   ]
+  },
+  {
+   "id": "OS1GE102-T11",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "open-ended",
+   "type_zh": "开放题",
+   "stem": "Using lines of latitude, describe the location of the continent of Africa.",
+   "explanation": "Step 1: Name the lines of latitude that cross Africa.\nStep 2: Say in which hemispheres Africa lies.",
+   "answer": "Africa lies on both sides of the Equator, so it is in both the Northern and Southern Hemispheres. The Tropic of Cancer crosses northern Africa and the Tropic of Capricorn crosses southern Africa, so most of Africa is in the tropics.",
+   "d": 2,
+   "mode": "parent",
+   "marking": [
+    "states that the Equator passes through Africa / Africa is in both hemispheres [1]",
+    "uses the Tropics of Cancer and Capricorn correctly [1]"
+   ]
+  },
+  {
+   "id": "OS1GE102-T12",
+   "kp": "S1-GE-102",
+   "level": "Sec 1",
+   "subject": "Geography",
+   "type": "open-ended",
+   "type_zh": "开放题",
+   "stem": "Explain why maps and globes are both used to show the locations of continents and oceans. Give one advantage of each.",
+   "explanation": "Step 1: A globe is a model of the round Earth.\nStep 2: A map is a flat drawing, which is convenient but distorts shapes.",
+   "answer": "A globe shows the true shapes, sizes and positions of continents and oceans because it is round like the Earth. A map is flat, easy to carry and can show the whole world at once or a small area in detail, but shapes/sizes may be distorted.",
+   "d": 2,
+   "mode": "parent",
+   "marking": [
+    "one advantage of a globe (true shape/size/position) [1]",
+    "one advantage of a map (portable, see whole world at once, more detail) [1]"
+   ]
   }
  ],
  "byKp": {
@@ -49120,7 +49805,19 @@ window.XS_BANK = {
    "OS1SC101-10",
    "OS1SC101-11",
    "OS1SC101-12",
-   "OS1SC101-13"
+   "OS1SC101-13",
+   "OS1SC101-T01",
+   "OS1SC101-T02",
+   "OS1SC101-T03",
+   "OS1SC101-T04",
+   "OS1SC101-T05",
+   "OS1SC101-T06",
+   "OS1SC101-T07",
+   "OS1SC101-T08",
+   "OS1SC101-T09",
+   "OS1SC101-T10",
+   "OS1SC101-T11",
+   "OS1SC101-T12"
   ],
   "S1-SC-102": [
    "OS1SC102-01",
@@ -49594,7 +50291,19 @@ window.XS_BANK = {
    "OS1SC119-10",
    "OS1SC119-11",
    "OS1SC119-12",
-   "OS1SC119-13"
+   "OS1SC119-13",
+   "OS1SC119-T01",
+   "OS1SC119-T02",
+   "OS1SC119-T03",
+   "OS1SC119-T04",
+   "OS1SC119-T05",
+   "OS1SC119-T06",
+   "OS1SC119-T07",
+   "OS1SC119-T08",
+   "OS1SC119-T09",
+   "OS1SC119-T10",
+   "OS1SC119-T11",
+   "OS1SC119-T12"
   ],
   "S1-SC-120": [
    "OS1SC120-01",
@@ -49933,7 +50642,19 @@ window.XS_BANK = {
    "OS1GE102-10",
    "OS1GE102-11",
    "OS1GE102-12",
-   "OS1GE102-13"
+   "OS1GE102-13",
+   "OS1GE102-T01",
+   "OS1GE102-T02",
+   "OS1GE102-T03",
+   "OS1GE102-T04",
+   "OS1GE102-T05",
+   "OS1GE102-T06",
+   "OS1GE102-T07",
+   "OS1GE102-T08",
+   "OS1GE102-T09",
+   "OS1GE102-T10",
+   "OS1GE102-T11",
+   "OS1GE102-T12"
   ],
   "S1-GE-103": [
    "OS1GE103-01",
