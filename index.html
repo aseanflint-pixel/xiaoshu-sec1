@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>小树的赚钱能力 · 中一</title>
+<title>我的赚钱能力 · 中一</title>
 <style>
 :root{--ink:#16233b;--muted:#6b7488;--bg:#f3f0e7;--card:#fff;--gold:#f2b21b;--gold2:#ffd866;--green:#15a066;--line:#e6e0d0;--navy:#13274a}
 *{box-sizing:border-box}
@@ -193,8 +193,8 @@ a{color:inherit;text-decoration:none}
 </style>
 <link rel="stylesheet" href="assets/treasure.css?v=20261129b">
 <!-- cloud-login:start (cloud login hooks; see assets/cloud/README.md) -->
-<script src="assets/cloud/cloud-config.js?v=20261201g"></script>
-<script src="assets/cloud/cloud.js?v=20261201g"></script>
+<script src="assets/cloud/cloud-config.js?v=20261201h"></script>
+<script src="assets/cloud/cloud.js?v=20261201h"></script>
 <!-- cloud-login:end -->
 </head>
 <body>
@@ -212,13 +212,13 @@ const CN_PAGES = {hcl: true};
 const XS_I18N = {
  zh: {
   "lang.zh": "中文", "lang.en": "English", "lang.cnOnly": "华文页面只用中文", "lang.aria": "界面语言",
-  "title": "小树的赚钱能力 · 中一", "tag.coin": "💰 虚拟币", "tag.example": "月薪是示例", "perMonth": "/月", "coinExample": "虚拟币 · 示例数据",
+  "title": "我的赚钱能力 · 中一", "tag.coin": "💰 虚拟币", "tag.example": "月薪是示例", "perMonth": "/月", "coinExample": "虚拟币 · 示例数据",
   "job.0": "实习生", "job.0d": "刚入行，边学边做", "job.1": "初级职员", "job.1d": "能独立完成简单任务", "job.2": "高级职员", "job.2d": "能解决复杂问题",
   "job.3": "专家", "job.3d": "大家遇到难题都来问你", "job.4": "老板", "job.4d": "用知识创业，自己说了算",
   "skill.math": "计算理财力", "skill.sci": "研发创新力", "skill.his": "历史洞察力", "skill.geo": "全球视野", "skill.eng": "英文沟通力", "skill.hcl": "华文表达力",
   "subj.sci": "科学", "subj.eng": "英文", "subj.hcl": "高级华文", "subj.math": "数学", "subj.geo": "地理", "subj.his": "历史",
   "chart.aria": "知识掌握程度和月薪的关系", "chart.here": "你在这里 {p}%", "chart.y": "月薪（虚拟 S$）", "chart.x": "知识掌握程度 →",
-  "home.h1": "💼 小树的赚钱能力", "home.sub": "中一 Sec 1 · 掌握的知识越多，月薪越高", "home.level": "现在的收入等级 · 第 {i} / {n} 级",
+  "home.h1": "💼 我的赚钱能力", "home.sub": "中一 Sec 1 · 掌握的知识越多，月薪越高", "home.level": "现在的收入等级 · 第 {i} / {n} 级",
   "home.payUnit": "/ 月（虚拟）", "home.hourly": "时薪 {h} · 全部掌握后月薪 {all}", "home.know": "知识掌握", "home.arrow": "⬇ 掌握程度决定赚钱能力 ⬇", "home.earn": "每月能赚",
   "stat.done": "已完成", "stat.left": "还剩", "stat.leftTopics": "个知识点未完成", "stat.leftShort": "个未完成",
   "home.nudge": "再掌握 <b>{k}</b> 个知识点 → 月薪涨到 <b>{s}</b>（+{d}）", "home.nudgeJob": "<br>再掌握 <b>{n}</b> 个 → 升职为 <b>{job}</b>，月薪 <b>{s}</b>",
@@ -253,13 +253,13 @@ const XS_I18N = {
  },
  en: {
   "lang.zh": "中文", "lang.en": "English", "lang.cnOnly": "华文页面只用中文", "lang.aria": "Language",
-  "title": "Xiaoshu's Earning Power · Sec 1", "tag.coin": "💰 Virtual coins", "tag.example": "Pay is an example", "perMonth": "/month", "coinExample": "Virtual coins · Example data",
+  "title": "My Earning Power · Sec 1", "tag.coin": "💰 Virtual coins", "tag.example": "Pay is an example", "perMonth": "/month", "coinExample": "Virtual coins · Example data",
   "job.0": "Intern", "job.0d": "Just started, learning on the job", "job.1": "Junior staff", "job.1d": "Can do simple tasks on your own", "job.2": "Senior staff", "job.2d": "Can solve hard problems",
   "job.3": "Expert", "job.3d": "Everyone brings you their toughest questions", "job.4": "Boss", "job.4d": "Started a business with what you know, and you're in charge",
   "skill.math": "Money maths", "skill.sci": "Invention power", "skill.his": "History insight", "skill.geo": "Global view", "skill.eng": "English communication", "skill.hcl": "Chinese expression",
   "subj.sci": "Science", "subj.eng": "English", "subj.hcl": "Higher Chinese", "subj.math": "Maths", "subj.geo": "Geography", "subj.his": "History",
   "chart.aria": "How what you know links to your monthly pay", "chart.here": "You're here {p}%", "chart.y": "Monthly pay (virtual S$)", "chart.x": "How much you know →",
-  "home.h1": "💼 Xiaoshu's Earning Power", "home.sub": "Sec 1 · The more you know, the more you earn", "home.level": "Your pay level now · {i} of {n}",
+  "home.h1": "💼 My Earning Power", "home.sub": "Sec 1 · The more you know, the more you earn", "home.level": "Your pay level now · {i} of {n}",
   "home.payUnit": "/ month (virtual)", "home.hourly": "{h} an hour · {all} a month once you know everything", "home.know": "What you know", "home.arrow": "⬇ What you know decides what you earn ⬇", "home.earn": "Monthly pay",
   "stat.done": "Done", "stat.left": "Left", "stat.leftTopics": "topics to go", "stat.leftShort": "to go",
   "home.nudge": "Learn <b>{k}</b> more topics → your pay goes up to <b>{s}</b> (+{d})", "home.nudgeJob": "<br>Learn <b>{n}</b> more → get promoted to <b>{job}</b>, earning <b>{s}</b> a month",
