@@ -49032,6 +49032,565 @@ window.XS_BANK = {
     "one advantage of a globe (true shape/size/position) [1]",
     "one advantage of a map (portable, see whole world at once, more detail) [1]"
    ]
+  },
+  {
+   "id": "OS1MA119-T01",
+   "kp": "S1-MA-119",
+   "level": "Sec 1",
+   "subject": "Mathematics",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "A $40 shirt is sold at a 10% discount. Find the selling price.",
+   "explanation": "Step 1: Discount = 10% of $40 = $4.\nStep 2: Selling price = $40 − $4 = $36.",
+   "answer": "$36",
+   "d": 0,
+   "mode": "exact",
+   "exact": [
+    "$36",
+    "36",
+    "$36.00",
+    "36.00"
+   ]
+  },
+  {
+   "id": "OS1MA119-T02",
+   "kp": "S1-MA-119",
+   "level": "Sec 1",
+   "subject": "Mathematics",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "GST is 9%. How much GST is charged on a $200 item?",
+   "explanation": "Step 1: GST = 9% of $200.\nStep 2: = 9/100 × 200 = $18.",
+   "answer": "$18",
+   "d": 0,
+   "mode": "exact",
+   "exact": [
+    "$18",
+    "18",
+    "$18.00",
+    "18.00"
+   ]
+  },
+  {
+   "id": "OS1MA119-T03",
+   "kp": "S1-MA-119",
+   "level": "Sec 1",
+   "subject": "Mathematics",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "Find the simple interest on $1 000 at 2% per annum for 1 year.",
+   "explanation": "Step 1: Simple interest = P × R × T ÷ 100.\nStep 2: = 1000 × 2 × 1 ÷ 100 = $20.",
+   "answer": "$20",
+   "d": 0,
+   "mode": "exact",
+   "exact": [
+    "$20",
+    "20",
+    "$20.00",
+    "20.00"
+   ]
+  },
+  {
+   "id": "OS1HI002-T01",
+   "kp": "S1-HI-002",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "What was Singapore called in the 1300s?",
+   "explanation": "In the 1300s the island was known as Temasek; the name Singapura appears in later accounts.",
+   "answer": "(3) Temasek",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "Batavia",
+    "Melaka",
+    "Temasek",
+    "Penang"
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1HI002-T02",
+   "kp": "S1-HI-002",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which hill in Singapore has given archaeologists many finds from the 1300s, such as Chinese porcelain and coins?",
+   "explanation": "Excavations on Fort Canning Hill uncovered many 14th-century objects.",
+   "answer": "(3) Fort Canning Hill",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "Bukit Timah Hill",
+    "Telok Blangah Hill",
+    "Fort Canning Hill",
+    "Mount Faber"
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1HI002-T03",
+   "kp": "S1-HI-002",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "What decided the sailing seasons for traders in the region before 1819?",
+   "explanation": "Sailing ships depended on the monsoon winds, which change direction at different times of the year.",
+   "answer": "(2) the monsoon winds",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "sandstorms",
+    "the monsoon winds",
+    "snowfall",
+    "tornadoes"
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1HI002-T04",
+   "kp": "S1-HI-002",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "Fill in the blank: The large Chinese sailing ships that traded in the region were called ______.",
+   "explanation": "Chinese trading ships were called junks.\nAnswer: junks",
+   "answer": "junks",
+   "d": 0,
+   "mode": "exact",
+   "exact": [
+    "junks",
+    "junk"
+   ]
+  },
+  {
+   "id": "OS1HI002-T05",
+   "kp": "S1-HI-002",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which 14th-century Chinese traveller wrote an account that describes Temasek (Danmaxi)?",
+   "explanation": "Wang Dayuan's account from the 1300s describes Danmaxi (Temasek).",
+   "answer": "(1) Wang Dayuan",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "Wang Dayuan",
+    "Zheng He",
+    "Ibn Battuta",
+    "Marco Polo"
+   ],
+   "answer_index": 0
+  },
+  {
+   "id": "OS1HI002-T06",
+   "kp": "S1-HI-002",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which statement best explains why Temasek declined around 1400?",
+   "explanation": "Temasek was attacked by stronger neighbours (accounts mention Majapahit and Siam), and the new port of Melaka drew traders away.",
+   "answer": "(2) It was caught up in conflicts between stronger powers in the region, and traders later moved to Melaka.",
+   "d": 2,
+   "mode": "choice",
+   "options": [
+    "A volcano destroyed the island.",
+    "It was caught up in conflicts between stronger powers in the region, and traders later moved to Melaka.",
+    "The British closed the port.",
+    "It ran out of fresh water."
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1HI002-T07",
+   "kp": "S1-HI-002",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Historians use Chinese records, the Malay Annals and archaeological finds to study Temasek. Why is it useful to compare these sources?",
+   "explanation": "Every source has gaps or bias; cross-checking different kinds of evidence makes conclusions stronger.",
+   "answer": "(2) Each type of source has limits, so when they agree a conclusion is more reliable.",
+   "d": 2,
+   "mode": "choice",
+   "options": [
+    "Only one of them can be true.",
+    "Each type of source has limits, so when they agree a conclusion is more reliable.",
+    "The Malay Annals are photographs of Temasek.",
+    "Archaeological finds always give exact dates."
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1HI002-T08",
+   "kp": "S1-HI-002",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Many pieces of Chinese porcelain from the 1300s were found at Fort Canning. What is the best inference from this?",
+   "explanation": "Large numbers of imported Chinese goods suggest regular trade with China, not rule by China.",
+   "answer": "(2) Temasek had trade links with China in the 1300s.",
+   "d": 2,
+   "mode": "choice",
+   "options": [
+    "Temasek was ruled by China.",
+    "Temasek had trade links with China in the 1300s.",
+    "The people of Temasek made all their porcelain themselves.",
+    "Temasek was a farming village with no trade."
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1HI002-T09",
+   "kp": "S1-HI-002",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "open-ended",
+   "type_zh": "开放题",
+   "stem": "'Singapore's history began in 1819.' How far do you agree? Explain your answer.",
+   "explanation": "Step 1: Think about what was happening in the 1300s.\nStep 2: Then think about the period 1400–1819.\nStep 3: Decide whether 1819 is a beginning or a turning point.",
+   "answer": "Disagree to a large extent. Singapore had a history long before 1819: in the 1300s Temasek was a busy port-of-call trading with China and the region (Chinese records, Fort Canning finds). After 1400 it declined but remained part of the Johor Sultanate's world, with people living around the river. 1819 marks the start of the British trading post, so it is a turning point, not the beginning.",
+   "d": 2,
+   "mode": "parent",
+   "marking": [
+    "disagrees, with evidence of Temasek as a port in the 1300s [2]",
+    "evidence of Singapore's links between 1400 and 1819 [1]",
+    "explains why 1819 is a turning point rather than a beginning [1]"
+   ]
+  },
+  {
+   "id": "OS1HI002-T10",
+   "kp": "S1-HI-002",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "open-ended",
+   "type_zh": "开放题",
+   "stem": "Explain how the rise and fall of other ports in the region affected Singapore before 1819.",
+   "explanation": "Step 1: Start with Srivijaya.\nStep 2: Then Melaka.\nStep 3: Then the European period.",
+   "answer": "The decline of Srivijaya in the 1200s left traders needing new ports, which helped Temasek rise in the 1300s. Around 1400, the rise of Melaka drew traders away and Singapore declined. Later, the Portuguese (1511) and the Dutch controlled Melaka, and Singapore remained a small settlement within the Johor Sultanate until 1819.",
+   "d": 2,
+   "mode": "parent",
+   "marking": [
+    "fall of Srivijaya helped Temasek rise [1]",
+    "rise of Melaka led to Singapore's decline [1]",
+    "later European control of Melaka / Johor Sultanate period [1]",
+    "clear explanation of cause and effect [1]"
+   ]
+  },
+  {
+   "id": "OS1HI003-T01",
+   "kp": "S1-HI-003",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "In which year was the treaty signed that allowed the British to set up a trading post in Singapore?",
+   "explanation": "The treaty with Sultan Hussein and Temenggong Abdul Rahman was signed in February 1819.\nAnswer: 1819",
+   "answer": "1819",
+   "d": 0,
+   "mode": "exact",
+   "exact": [
+    "1819"
+   ]
+  },
+  {
+   "id": "OS1HI003-T02",
+   "kp": "S1-HI-003",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which company did Stamford Raffles work for?",
+   "explanation": "Raffles was an official of the English (British) East India Company.",
+   "answer": "(2) the English East India Company",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "the Hudson's Bay Company",
+    "the English East India Company",
+    "the Dutch East India Company",
+    "the Straits Trading Company"
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1HI003-T03",
+   "kp": "S1-HI-003",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which European power was Britain's main rival for trade in the Malay Archipelago in the early 1800s?",
+   "explanation": "The Dutch controlled many ports in the archipelago and were Britain's main rivals there.",
+   "answer": "(3) the Dutch",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "the French",
+    "the Spanish",
+    "the Dutch",
+    "the Germans"
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1HI003-T04",
+   "kp": "S1-HI-003",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Whom did the British recognise as Sultan of Johor in 1819 so that a treaty for Singapore could be signed?",
+   "explanation": "Raffles recognised Tengku Hussein as Sultan Hussein Shah; his younger brother Tengku Abdul Rahman had been installed with Dutch support.",
+   "answer": "(3) Tengku Hussein",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "Tengku Abdul Rahman",
+    "Parameswara",
+    "Tengku Hussein",
+    "Sang Nila Utama"
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1HI003-T05",
+   "kp": "S1-HI-003",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Why was the Anglo-Dutch Treaty of 1824 important for Singapore?",
+   "explanation": "Under the 1824 treaty the Dutch dropped their objections to the British in Singapore, which made the British position secure.",
+   "answer": "(2) The Dutch accepted that Singapore would be under British control.",
+   "d": 2,
+   "mode": "choice",
+   "options": [
+    "It made Singapore an independent country.",
+    "The Dutch accepted that Singapore would be under British control.",
+    "The Dutch bought Singapore from the British.",
+    "It ended the Japanese Occupation."
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1HI004-T01",
+   "kp": "S1-HI-004",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "In 1826, Singapore, Penang and Melaka were grouped together as the ______.",
+   "explanation": "The three British settlements were grouped as the Straits Settlements in 1826.",
+   "answer": "(1) Straits Settlements",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "Straits Settlements",
+    "Federated Malay States",
+    "Crown Colony of Borneo",
+    "Malayan Union"
+   ],
+   "answer_index": 0
+  },
+  {
+   "id": "OS1HI004-T02",
+   "kp": "S1-HI-004",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which canal, opened in 1869, shortened the sea journey between Europe and Asia?",
+   "explanation": "The Suez Canal links the Mediterranean Sea and the Red Sea, so ships no longer had to sail around Africa.",
+   "answer": "(2) the Suez Canal",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "the Panama Canal",
+    "the Suez Canal",
+    "the Kiel Canal",
+    "the Grand Canal"
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1HI004-T03",
+   "kp": "S1-HI-004",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Singapore was a 'free port' in the 1800s. What does this mean?",
+   "explanation": "A free port charges no import or export duties, which attracted traders.",
+   "answer": "(3) No taxes were charged on goods traded through the port.",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "Ships could stay in the harbour for free forever.",
+    "Only British ships could use the port.",
+    "No taxes were charged on goods traded through the port.",
+    "Goods were given away for free."
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1HI004-T04",
+   "kp": "S1-HI-004",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which kind of ship, which did not depend on the monsoon winds, became common after the mid-1800s?",
+   "explanation": "Steamships used coal-powered engines, so they could sail in any season.",
+   "answer": "(4) the steamship",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "the sampan",
+    "the junk",
+    "the galleon",
+    "the steamship"
+   ],
+   "answer_index": 3
+  },
+  {
+   "id": "OS1HI004-T05",
+   "kp": "S1-HI-004",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "In which year did the Straits Settlements become a Crown Colony ruled directly from London?",
+   "explanation": "In 1867 control of the Straits Settlements passed from the government of British India to the Colonial Office in London.\nAnswer: 1867",
+   "answer": "1867",
+   "d": 0,
+   "mode": "exact",
+   "exact": [
+    "1867"
+   ]
+  },
+  {
+   "id": "OS1HI004-T06",
+   "kp": "S1-HI-004",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Why did the opening of the Suez Canal and the use of steamships increase Singapore's trade?",
+   "explanation": "The Suez route brought more Europe–Asia shipping through the Strait of Melaka, and steamships needed coaling stations such as Singapore.",
+   "answer": "(1) More ships took the shorter route through the Strait of Melaka and stopped at Singapore for coal and supplies.",
+   "d": 2,
+   "mode": "choice",
+   "options": [
+    "More ships took the shorter route through the Strait of Melaka and stopped at Singapore for coal and supplies.",
+    "The canal was built in Singapore.",
+    "Steamships needed the monsoon winds to reach Singapore.",
+    "Steamships could not sail past Singapore."
+   ],
+   "answer_index": 0
+  },
+  {
+   "id": "OS1HI005-T01",
+   "kp": "S1-HI-005",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Many Chinese immigrants came to Singapore in the 1800s mainly to ______.",
+   "explanation": "Most immigrants came to escape hardship at home and to find work, sending money back to their families.",
+   "answer": "(3) find work and earn money to send home",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "go on holiday",
+    "join the British army",
+    "find work and earn money to send home",
+    "study at university"
+   ],
+   "answer_index": 2
+  },
+  {
+   "id": "OS1HI005-T02",
+   "kp": "S1-HI-005",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which group of labourers from India helped to build early roads and buildings in Singapore in the 1800s?",
+   "explanation": "Indian convict labourers built roads, bridges and buildings such as St Andrew's Cathedral.",
+   "answer": "(4) Indian convicts",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "Dutch sailors",
+    "Portuguese priests",
+    "Japanese soldiers",
+    "Indian convicts"
+   ],
+   "answer_index": 3
+  },
+  {
+   "id": "OS1HI005-T03",
+   "kp": "S1-HI-005",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "How did clan and dialect associations help new Chinese immigrants?",
+   "explanation": "Clan and dialect associations were self-help groups that supported newcomers from the same home area.",
+   "answer": "(2) They gave them a place to stay, help with finding jobs and support from people of the same dialect group or village.",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "They ran the port for the British.",
+    "They gave them a place to stay, help with finding jobs and support from people of the same dialect group or village.",
+    "They collected taxes for the British.",
+    "They taught all immigrants to speak English."
+   ],
+   "answer_index": 1
+  },
+  {
+   "id": "OS1HI006-T01",
+   "kp": "S1-HI-006",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "short answer",
+   "type_zh": "简答题",
+   "stem": "In which year did Singapore fall to the Japanese?",
+   "explanation": "Singapore surrendered on 15 February 1942.\nAnswer: 1942",
+   "answer": "1942",
+   "d": 0,
+   "mode": "exact",
+   "exact": [
+    "1942"
+   ]
+  },
+  {
+   "id": "OS1HI006-T02",
+   "kp": "S1-HI-006",
+   "level": "Sec 1",
+   "subject": "History",
+   "type": "MCQ",
+   "type_zh": "选择题",
+   "stem": "Which British commander surrendered Singapore to the Japanese?",
+   "explanation": "Lieutenant-General Arthur Percival surrendered to General Yamashita on 15 February 1942.",
+   "answer": "(1) Lieutenant-General Arthur Percival",
+   "d": 0,
+   "mode": "choice",
+   "options": [
+    "Lieutenant-General Arthur Percival",
+    "Lord Louis Mountbatten",
+    "William Farquhar",
+    "Stamford Raffles"
+   ],
+   "answer_index": 0
   }
  ],
  "byKp": {
@@ -49112,7 +49671,17 @@ window.XS_BANK = {
    "OS1HI002-40",
    "OS1HI002-41",
    "OS1HI002-42",
-   "OS1HI002-43"
+   "OS1HI002-43",
+   "OS1HI002-T01",
+   "OS1HI002-T02",
+   "OS1HI002-T03",
+   "OS1HI002-T04",
+   "OS1HI002-T05",
+   "OS1HI002-T06",
+   "OS1HI002-T07",
+   "OS1HI002-T08",
+   "OS1HI002-T09",
+   "OS1HI002-T10"
   ],
   "S1-HI-003": [
    "OS1HI003-01",
@@ -49167,7 +49736,12 @@ window.XS_BANK = {
    "OS1HI003-50",
    "OS1HI003-51",
    "OS1HI003-52",
-   "OS1HI003-53"
+   "OS1HI003-53",
+   "OS1HI003-T01",
+   "OS1HI003-T02",
+   "OS1HI003-T03",
+   "OS1HI003-T04",
+   "OS1HI003-T05"
   ],
   "S1-HI-004": [
    "OS1HI004-01",
@@ -49236,7 +49810,13 @@ window.XS_BANK = {
    "OS1HI004-64",
    "OS1HI004-65",
    "OS1HI004-66",
-   "OS1HI004-67"
+   "OS1HI004-67",
+   "OS1HI004-T01",
+   "OS1HI004-T02",
+   "OS1HI004-T03",
+   "OS1HI004-T04",
+   "OS1HI004-T05",
+   "OS1HI004-T06"
   ],
   "S1-HI-005": [
    "OS1HI005-01",
@@ -49297,7 +49877,10 @@ window.XS_BANK = {
    "OS1HI005-56",
    "OS1HI005-57",
    "OS1HI005-58",
-   "OS1HI005-59"
+   "OS1HI005-59",
+   "OS1HI005-T01",
+   "OS1HI005-T02",
+   "OS1HI005-T03"
   ],
   "S1-HI-006": [
    "OS1HI006-01",
@@ -49346,7 +49929,9 @@ window.XS_BANK = {
    "OS1HI006-44",
    "OS1HI006-45",
    "OS1HI006-46",
-   "OS1HI006-47"
+   "OS1HI006-47",
+   "OS1HI006-T01",
+   "OS1HI006-T02"
   ],
   "S1-HCL-041": [
    "OS1HCL041-01",
@@ -51680,7 +52265,10 @@ window.XS_BANK = {
    "OS1MA119-22",
    "OS1MA119-23",
    "OS1MA119-24",
-   "OS1MA119-25"
+   "OS1MA119-25",
+   "OS1MA119-T01",
+   "OS1MA119-T02",
+   "OS1MA119-T03"
   ],
   "S1-MA-120": [
    "OS1MA120-01",
